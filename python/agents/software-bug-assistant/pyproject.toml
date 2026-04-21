@@ -7,7 +7,7 @@ license = "Apache-2.0"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-    "google-adk==1.1.1",
-    "python-dotenv==1.1.0",
+    "google-adk==1.18.0",
+    "python-dotenv==1.2.1",
     "toolbox-core==0.1.0",
 ]
